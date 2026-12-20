@@ -1,0 +1,107 @@
+InfernoSIM report  (1 step = 1 minute)
+========================================================================
+seed 103  terrain MOUNTAINS  storm AUTO  phase 1  fire starts at (0,0)
+step  new active affected burned cleared  weather
+   0    0      1        1      0       0  30C 40% rain 0 wind 5 E
+   1    0      1        1      0       0  29C 44% rain 0 wind 5 E
+   2    1      2        2      0       0  30C 42% rain 0 wind 4 E
+   3    2      4        4      0       0  28C 39% rain 1 wind 4 E
+   4    2      5        6      1       0  29C 40% rain 0 wind 4 S
+   5    1      5        7      2       0  31C 39% rain 0 wind 4 S
+   6    1      6        8      2       0  31C 42% rain 0 wind 4 S
+   7    0      5        8      3       0  30C 38% rain 0 wind 3 E
+   8    1      5        9      4       0  30C 38% rain 0 wind 5 E
+   9    0      3        9      6       0  32C 42% rain 0 wind 3 E
+  10    3      5       12      7       0  32C 44% rain 0 wind 3 E
+  11    2      5       14      9       0  33C 44% rain 0 wind 5 E
+  12    1      6       15      9       0  35C 47% rain 0 wind 7 E
+  13    1      6       16     10       0  33C 43% rain 0 wind 6 E
+  14    1      6       17     11       0  35C 48% rain 1 wind 4 E
+  15    1      4       18     14       0  35C 45% rain 0 wind 5 S
+  16    1      4       19     15       0  33C 40% rain 1 wind 6 S
+  17    0      3       19     16       0  34C 45% rain 0 wind 6 W
+  18    0      3       19     16       0  32C 44% rain 0 wind 7 W
+  19    1      3       20     17       0  33C 39% rain 0 wind 6 W
+  20    1      2       21     19       0  33C 35% rain 1 wind 4 W
+  21    0      2       21     19       0  33C 37% rain 0 wind 6 W
+  22    2      3       23     20       0  32C 36% rain 1 wind 4 W
+  23    2      4       25     21       0  33C 41% rain 1 wind 2 W
+  24    2      6       27     21       0  34C 45% rain 0 wind 3 W
+  25    2      8       29     21       0  33C 42% rain 0 wind 1 W
+  26    0      5       29     24       0  35C 46% rain 0 wind 3 W
+  27    0      3       29     26       0  33C 46% rain 0 wind 2 N
+  28    2      4       31     27       0  34C 47% rain 0 wind 3 N
+  29    2      6       33     27       0  35C 49% rain 0 wind 5 N
+  30    0      4       33     29       0  34C 54% rain 0 wind 6 N
+  31    2      6       35     29       0  34C 58% rain 0 wind 4 N
+  32    2      8       37     29       0  32C 59% rain 0 wind 3 N
+  33    1      6       38     32       0  33C 57% rain 0 wind 4 N storm (25,9)
+  34    3      6       41     35       0  32C 62% rain 0 wind 6 N storm (25,10)
+  35    0      3       41     38       0  32C 62% rain 0 wind 4 N storm (25,11)
+  36    1      3       42     39       0  32C 62% rain 0 wind 5 N storm (25,12)
+  37    1      3       43     40       0  34C 63% rain 0 wind 3 N
+  38    0      3       43     40       0  35C 68% rain 0 wind 3 N
+  39    0      2       43     41       0  37C 70% rain 1 wind 5 N
+  40    0      2       43     41       0  38C 67% rain 1 wind 4 W
+  41    0      1       43     42       0  37C 69% rain 1 wind 3 W
+  42    1      1       44     43       0  37C 69% rain 0 wind 4 W
+  43    1      2       45     43       0  35C 69% rain 0 wind 3 W
+  44    0      2       45     43       0  37C 64% rain 0 wind 3 W
+  45    1      2       46     44       0  35C 63% rain 0 wind 5 W
+  46    2      4       48     44       0  36C 67% rain 0 wind 4 W
+  47    1      5       49     44       0  34C 68% rain 1 wind 5 W
+  48    0      3       49     46       0  32C 71% rain 1 wind 5 W
+  49    1      3       50     47       0  33C 74% rain 0 wind 6 W
+  50    0      3       50     47       0  31C 76% rain 0 wind 8 W
+  51    0      1       50     49       0  32C 74% rain 0 wind 10 W
+  52    0      1       50     49       0  34C 75% rain 0 wind 12 N
+  53    0      1       50     49       0  32C 70% rain 0 wind 11 N
+  54    0      0       50     50       0  30C 75% rain 0 wind 13 W
+stop OUT after 54 minutes
+========================================================================
+seed 103  terrain MOUNTAINS  storm AUTO  phase 2  fire starts at (0,0)
+step  new active affected burned cleared  weather
+   0    0      1        1      0       0  30C 40% rain 0 wind 5 E
+   1    0      1        1      0       0  29C 44% rain 0 wind 5 E
+   2    1      2        2      0       0  30C 42% rain 0 wind 4 E
+   3    2      4        4      0       0  28C 39% rain 1 wind 4 E
+   4    2      5        6      1       0  29C 40% rain 0 wind 4 S
+   5    1      5        7      2       0  31C 39% rain 0 wind 4 S
+   6    1      6        8      2       0  31C 42% rain 0 wind 4 S
+   7    0      3        8      3       0  30C 38% rain 0 wind 3 E
+   8    1      3        8      3       0  30C 38% rain 0 wind 5 E
+   9    0      0        8      5       0  32C 42% rain 0 wind 3 E
+DECISIONS
+   4  NO_ROUTE U1 WaterCrew
+   4  NO_ROUTE U2 FirebreakCrew
+   4  NO_ROUTE U3 Volunteer
+   4  FLY U4 Helicopter to (25,25)
+   4  FLY U5 AirTanker to (23,22)
+   5  NO_ROUTE U1 WaterCrew
+   5  NO_ROUTE U2 FirebreakCrew
+   5  NO_ROUTE U3 Volunteer
+   5  FLY U4 Helicopter to (20,20)
+   5  FLY U5 AirTanker to (15,15)
+   6  NO_ROUTE U1 WaterCrew
+   6  NO_ROUTE U2 FirebreakCrew
+   6  NO_ROUTE U3 Volunteer
+   6  FLY U4 Helicopter to (15,15)
+   6  FLY U5 AirTanker to (8,7)
+   7  NO_ROUTE U1 WaterCrew
+   7  NO_ROUTE U2 FirebreakCrew
+   7  NO_ROUTE U3 Volunteer
+   7  FLY U4 Helicopter to (11,9)
+   7  DROP U5 AirTanker on (4,0) cells 2, credits 35
+   8  NO_ROUTE U1 WaterCrew
+   8  NO_ROUTE U2 FirebreakCrew
+   8  NO_ROUTE U3 Volunteer
+   8  FLY U4 Helicopter to (5,5)
+   8  DROP U5 AirTanker on (0,2) cells 1, credits 30
+   9  NO_ROUTE U1 WaterCrew
+   9  NO_ROUTE U2 FirebreakCrew
+   9  NO_ROUTE U3 Volunteer
+   9  DROP U4 Helicopter on (3,0) cells 1, credits 27
+   9  FLY U5 AirTanker to (8,9)
+stop OUT after 9 minutes
+========================================================================
+A = 50, B = 8, reduction 84.0%

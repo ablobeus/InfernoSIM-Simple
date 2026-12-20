@@ -1,0 +1,48 @@
+InfernoSIM report  (1 step = 1 minute)
+========================================================================
+seed 105  terrain HILLS  storm AUTO  phase 1  fire starts at (0,1)
+step  new active affected burned cleared  weather
+   0    0      1        1      0       0  30C 40% rain 0 wind 5 E
+   1    0      1        1      0       0  32C 43% rain 0 wind 3 E
+   2    1      2        2      0       0  34C 42% rain 0 wind 3 E
+   3    0      2        2      0       0  33C 44% rain 0 wind 2 E
+   4    0      2        2      0       0  35C 48% rain 1 wind 0 E
+   5    0      1        2      1       0  36C 43% rain 0 wind 0 E
+   6    0      1        2      1       0  35C 43% rain 0 wind 0 E
+   7    0      0        2      2       0  35C 38% rain 0 wind 1 E
+stop OUT after 7 minutes
+========================================================================
+seed 105  terrain HILLS  storm AUTO  phase 2  fire starts at (0,1)
+step  new active affected burned cleared  weather
+   0    0      1        1      0       0  30C 40% rain 0 wind 5 E
+   1    0      1        1      0       0  32C 43% rain 0 wind 3 E
+   2    1      2        2      0       0  34C 42% rain 0 wind 3 E
+   3    0      2        2      0       0  33C 44% rain 0 wind 2 E
+   4    0      2        2      0       0  35C 48% rain 1 wind 0 E
+   5    0      1        2      1       0  36C 43% rain 0 wind 0 E
+   6    0      1        2      1       0  35C 43% rain 0 wind 0 E
+   7    0      0        2      1       0  35C 38% rain 0 wind 1 E
+DECISIONS
+   4  MOVE U1 WaterCrew to (13,14)
+   4  NO_ROUTE U2 FirebreakCrew
+   4  NO_ROUTE U3 Volunteer
+   4  FLY U4 Helicopter to (25,25)
+   4  FLY U5 AirTanker to (22,23)
+   5  MOVE U1 WaterCrew to (13,15)
+   5  NO_ROUTE U2 FirebreakCrew
+   5  NO_ROUTE U3 Volunteer
+   5  FLY U4 Helicopter to (20,20)
+   5  FLY U5 AirTanker to (15,15)
+   6  MOVE U1 WaterCrew to (13,16)
+   6  NO_ROUTE U2 FirebreakCrew
+   6  NO_ROUTE U3 Volunteer
+   6  FLY U4 Helicopter to (15,15)
+   6  FLY U5 AirTanker to (7,8)
+   7  MOVE U1 WaterCrew to (14,16)
+   7  NO_ROUTE U2 FirebreakCrew
+   7  NO_ROUTE U3 Volunteer
+   7  FLY U4 Helicopter to (10,10)
+   7  DROP U5 AirTanker on (0,2) cells 1, credits 35
+stop OUT after 7 minutes
+========================================================================
+A = 2, B = 2, reduction 0.0%

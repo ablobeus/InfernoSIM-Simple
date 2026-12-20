@@ -1,0 +1,314 @@
+InfernoSIM report  (1 step = 1 minute)
+========================================================================
+seed 107  terrain PLAINS  storm AUTO  phase 1  fire starts at (0,0)
+step  new active affected burned cleared  weather
+   0    0      1        1      0       0  30C 40% rain 0 wind 5 E
+   1    1      2        2      0       0  31C 39% rain 0 wind 6 E
+   2    1      3        3      0       0  32C 38% rain 1 wind 7 E
+   3    2      4        5      1       0  33C 38% rain 0 wind 5 S
+   4    2      5        7      2       0  32C 43% rain 0 wind 5 S
+   5    2      7        9      2       0  32C 40% rain 0 wind 3 S
+   6    3      7       12      5       0  34C 43% rain 0 wind 2 S
+   7    4      9       16      7       0  36C 44% rain 0 wind 0 S
+   8    4     12       20      8       0  38C 45% rain 0 wind 0 S storm (4,29)
+   9    6     14       26     12       0  40C 48% rain 0 wind 0 S
+  10    2     10       28     18       0  41C 53% rain 1 wind 1 S
+  11    8     14       36     22       0  42C 49% rain 0 wind 0 S
+  12    5     14       41     27       0  42C 45% rain 0 wind 0 S
+  13    4     15       45     30       0  40C 44% rain 0 wind 0 S
+  14    5     12       50     38       0  40C 43% rain 1 wind 2 S
+  15    6     14       56     42       0  42C 47% rain 0 wind 1 S
+  16    8     18       64     46       0  44C 45% rain 0 wind 1 S
+  17    7     19       71     52       0  43C 47% rain 0 wind 3 S
+  18    8     21       79     58       0  44C 51% rain 1 wind 1 S
+  19    6     21       85     64       0  42C 47% rain 0 wind 0 S
+  20    7     20       92     72       0  41C 46% rain 1 wind 2 S
+  21    5     16       97     81       0  42C 41% rain 0 wind 0 S
+  22    5     14      102     88       0  44C 37% rain 0 wind 0 S
+  23    5     13      107     94       0  43C 34% rain 0 wind 1 S
+  24    3     12      110     98       0  42C 33% rain 1 wind 3 S
+  25    4     12      114    102       0  40C 33% rain 0 wind 5 S
+  26    4     10      118    108       0  39C 33% rain 0 wind 3 S
+  27    4      9      122    113       0  38C 28% rain 0 wind 1 W
+  28    7     11      129    118       0  40C 30% rain 0 wind 0 W
+  29    6     16      135    119       0  41C 29% rain 0 wind 1 N
+  30   10     18      145    127       0  40C 28% rain 1 wind 0 W
+  31    7     19      152    133       0  39C 27% rain 0 wind 1 W
+  32    8     18      160    142       0  38C 30% rain 0 wind 0 W
+  33    7     20      167    147       0  36C 29% rain 1 wind 0 N
+  34   11     23      178    155       0  34C 27% rain 0 wind 2 N
+  35   12     25      190    165       0  35C 28% rain 0 wind 4 N
+  36   13     28      203    175       0  34C 27% rain 0 wind 4 N
+  37    9     30      212    182       0  32C 26% rain 1 wind 5 N
+  38   12     26      224    198       0  33C 31% rain 0 wind 7 N
+  39    9     26      233    207       0  35C 28% rain 0 wind 5 N
+  40   18     34      251    217       0  33C 33% rain 0 wind 4 N
+  41   12     34      263    229       0  32C 35% rain 0 wind 5 N
+  42    9     29      272    243       0  33C 32% rain 1 wind 7 N
+  43   12     32      284    252       0  33C 36% rain 1 wind 7 N
+  44    6     24      290    266       0  35C 35% rain 0 wind 6 N
+  45   11     24      301    277       0  36C 38% rain 0 wind 8 N
+  46   13     28      314    286       0  36C 33% rain 0 wind 9 N storm (22,24)
+  47   12     32      326    294       0  36C 31% rain 0 wind 11 N storm (22,25)
+  48   11     33      337    304       0  34C 31% rain 0 wind 10 N storm (22,26)
+  49    6     25      343    318       0  33C 27% rain 1 wind 9 N storm (22,27)
+  50    7     21      350    329       0  32C 23% rain 1 wind 8 N
+  51    7     18      357    339       0  31C 25% rain 0 wind 7 N
+  52    4     14      361    347       0  33C 27% rain 0 wind 5 N
+  53    4     10      365    355       0  35C 29% rain 0 wind 3 N
+  54    3      9      368    359       0  34C 29% rain 0 wind 3 N
+  55    6     11      374    363       0  32C 25% rain 0 wind 1 N storm (20,25)
+  56   10     18      384    366       0  34C 26% rain 1 wind 2 N storm (20,26)
+  57    8     20      392    372       0  35C 29% rain 0 wind 0 N storm (20,27)
+  58    9     22      401    379       0  37C 31% rain 0 wind 2 N storm (20,28)
+  59    9     22      410    388       0  36C 29% rain 0 wind 1 W
+  60    9     26      419    393       0  35C 26% rain 1 wind 1 W
+  61   11     26      430    404       0  37C 27% rain 0 wind 1 W
+  62    7     22      437    415       0  37C 32% rain 0 wind 3 W
+  63    7     19      444    425       0  38C 31% rain 0 wind 1 W
+  64    5     16      449    433       0  40C 31% rain 0 wind 2 W
+  65    5     13      454    441       0  39C 36% rain 0 wind 4 W
+  66    3     11      457    446       0  39C 41% rain 0 wind 3 W
+  67    6     15      463    448       0  40C 40% rain 1 wind 1 W
+  68    4     11      467    456       0  41C 39% rain 0 wind 1 W
+  69    6     14      473    459       0  41C 37% rain 0 wind 0 W
+  70    5     12      478    466       0  41C 33% rain 0 wind 2 W
+  71    6     14      484    470       0  39C 34% rain 0 wind 0 W
+  72    5     17      489    472       0  37C 32% rain 0 wind 0 W
+  73    3     12      492    480       0  38C 32% rain 0 wind 0 W
+  74    7     13      499    486       0  39C 29% rain 0 wind 0 W
+  75    9     17      508    491       0  41C 32% rain 0 wind 0 W
+  76    5     18      513    495       0  41C 28% rain 0 wind 1 W
+  77    3     11      516    505       0  39C 33% rain 0 wind 3 W
+  78    8     13      524    511       0  41C 34% rain 0 wind 2 W
+  79    6     17      530    513       0  41C 30% rain 1 wind 1 W
+  80    9     18      539    521       0  42C 31% rain 0 wind 1 W
+  81   12     23      551    528       0  40C 35% rain 0 wind 0 W
+  82   12     26      563    537       0  42C 32% rain 0 wind 0 W
+  83   16     34      579    545       0  43C 34% rain 0 wind 2 W
+  84   12     34      591    557       0  45C 37% rain 0 wind 2 W storm (6,17)
+  85    7     27      598    571       0  44C 33% rain 1 wind 4 N storm (6,18)
+  86   12     28      610    582       0  45C 32% rain 0 wind 3 N storm (6,19)
+  87   10     28      620    592       0  45C 29% rain 0 wind 5 N storm (6,20)
+  88    7     24      627    603       0  45C 25% rain 0 wind 6 N
+  89    7     20      634    614       0  43C 29% rain 1 wind 8 N
+  90    7     19      641    622       0  43C 27% rain 0 wind 10 N
+  91    8     19      649    630       0  43C 23% rain 0 wind 12 N
+  92    9     23      658    635       0  43C 27% rain 1 wind 12 N
+  93    4     18      662    644       0  45C 28% rain 0 wind 11 N
+  94    8     17      670    653       0  45C 32% rain 0 wind 11 N
+  95    3     15      673    658       0  45C 27% rain 0 wind 9 N
+  96    4     12      677    665       0  45C 25% rain 0 wind 8 N
+  97    5      9      682    673       0  45C 22% rain 0 wind 10 N
+  98    5     12      687    675       0  45C 19% rain 0 wind 10 N
+  99    2      7      689    682       0  44C 19% rain 0 wind 9 N
+ 100    6     10      695    685       0  42C 15% rain 0 wind 11 N
+ 101    3     10      698    688       0  42C 10% rain 0 wind 11 N
+ 102    7     12      705    693       0  43C 9% rain 0 wind 10 N
+ 103    7     16      712    696       0  45C 4% rain 1 wind 8 N
+ 104    7     16      719    703       0  43C 0% rain 0 wind 8 N
+ 105    4     12      723    711       0  41C 0% rain 0 wind 10 N
+ 106    7     14      730    716       0  42C 4% rain 1 wind 10 N
+ 107    4     14      734    720       0  41C 8% rain 0 wind 12 N
+ 108    1      6      735    729       0  42C 9% rain 0 wind 13 E
+ 109    1      4      736    732       0  41C 11% rain 1 wind 13 S
+ 110    0      2      736    734       0  42C 10% rain 0 wind 14 S
+ 111    1      1      737    736       0  44C 6% rain 0 wind 13 S
+ 112    1      2      738    736       0  43C 6% rain 0 wind 11 S
+ 113    2      4      740    736       0  45C 6% rain 0 wind 9 W
+ 114    1      4      741    737       0  45C 4% rain 0 wind 7 W
+ 115    0      2      741    739       0  45C 1% rain 1 wind 5 W
+ 116    0      1      741    740       0  45C 2% rain 0 wind 7 W
+ 117    0      0      741    741       0  45C 7% rain 0 wind 9 W
+stop OUT after 117 minutes
+========================================================================
+seed 107  terrain PLAINS  storm AUTO  phase 2  fire starts at (0,0)
+step  new active affected burned cleared  weather
+   0    0      1        1      0       0  30C 40% rain 0 wind 5 E
+   1    1      2        2      0       0  31C 39% rain 0 wind 6 E
+   2    1      3        3      0       0  32C 38% rain 1 wind 7 E
+   3    2      4        5      1       0  33C 38% rain 0 wind 5 S
+   4    2      5        7      2       0  32C 43% rain 0 wind 5 S
+   5    2      7        9      2       0  32C 40% rain 0 wind 3 S
+   6    3      7       12      5       0  34C 43% rain 0 wind 2 S
+   7    1      4       13      7       0  36C 44% rain 0 wind 0 S
+   8    2      4       15      8       0  38C 45% rain 0 wind 0 S storm (4,29)
+   9    3      5       18      9       0  40C 48% rain 0 wind 0 S
+  10    2      4       19     11       0  41C 53% rain 1 wind 1 S
+  11    4      7       22     12       0  42C 49% rain 0 wind 0 S
+  12    1      5       23     15       0  42C 45% rain 0 wind 0 S
+  13    3      5       25     18       0  40C 44% rain 0 wind 0 S
+  14    0      4       25     19       0  40C 43% rain 1 wind 2 S
+  15    2      5       27     20       0  42C 47% rain 0 wind 1 S
+  16    3      5       30     23       0  44C 45% rain 0 wind 1 S
+  17    2      6       32     24       0  43C 47% rain 0 wind 3 S
+  18    2      5       34     27       0  44C 51% rain 1 wind 1 S
+  19    2      6       36     27       0  42C 47% rain 0 wind 0 S
+  20    1      4       37     28       0  41C 46% rain 1 wind 2 S
+  21    1      3       38     30       0  42C 41% rain 0 wind 0 S
+  22    3      4       41     32       0  44C 37% rain 0 wind 0 S
+  23    3      6       44     32       0  43C 34% rain 0 wind 1 S
+  24    3      6       47     34       0  42C 33% rain 1 wind 3 S
+  25    2      7       49     35       0  40C 33% rain 0 wind 5 S
+  26    4     10       53     36       0  39C 33% rain 0 wind 3 S
+  27    3      9       56     40       0  38C 28% rain 0 wind 1 W
+  28    3     10       59     42       0  40C 30% rain 0 wind 0 W
+  29    3      8       62     46       0  41C 29% rain 0 wind 1 N
+  30    0      3       62     49       0  40C 28% rain 1 wind 0 W
+  31    1      2       63     51       0  39C 27% rain 0 wind 1 W
+  32    0      1       63     52       0  38C 30% rain 0 wind 0 W
+  33    0      0       63     53       0  36C 29% rain 1 wind 0 N
+DECISIONS
+   4  MOVE U1 WaterCrew to (13,14)
+   4  MOVE U2 FirebreakCrew to (27,0)
+   4  MOVE U3 Volunteer to (1,28)
+   4  FLY U4 Helicopter to (25,25)
+   4  FLY U5 AirTanker to (22,23)
+   5  MOVE U1 WaterCrew to (12,14)
+   5  MOVE U2 FirebreakCrew to (26,0)
+   5  MOVE U3 Volunteer to (1,27)
+   5  FLY U4 Helicopter to (20,20)
+   5  FLY U5 AirTanker to (15,15)
+   6  MOVE U1 WaterCrew to (11,14)
+   6  MOVE U2 FirebreakCrew to (25,0)
+   6  MOVE U3 Volunteer to (2,27)
+   6  FLY U4 Helicopter to (15,15)
+   6  FLY U5 AirTanker to (8,7)
+   7  MOVE U1 WaterCrew to (10,14)
+   7  MOVE U2 FirebreakCrew to (24,0)
+   7  MOVE U3 Volunteer to (2,26)
+   7  FLY U4 Helicopter to (11,9)
+   7  DROP U5 AirTanker on (4,1) cells 2, credits 35
+   8  MOVE U1 WaterCrew to (9,14)
+   8  MOVE U2 FirebreakCrew to (23,0)
+   8  MOVE U3 Volunteer to (2,25)
+   8  FLY U4 Helicopter to (4,6)
+   8  DROP U5 AirTanker on (0,4) cells 1, credits 30
+   9  MOVE U1 WaterCrew to (8,14)
+   9  MOVE U2 FirebreakCrew to (22,0)
+   9  MOVE U3 Volunteer to (2,24)
+   9  DROP U4 Helicopter on (3,2) cells 1, credits 27
+   9  FLY U5 AirTanker to (8,11)
+  10  MOVE U1 WaterCrew to (7,14)
+  10  MOVE U2 FirebreakCrew to (21,0)
+  10  MOVE U3 Volunteer to (2,23)
+  10  DROP U4 Helicopter on (2,4) cells 1, credits 24
+  10  FLY U5 AirTanker to (16,18)
+  11  MOVE U1 WaterCrew to (6,14)
+  11  MOVE U2 FirebreakCrew to (20,0)
+  11  MOVE U3 Volunteer to (2,22)
+  11  FLY U4 Helicopter to (7,9)
+  11  FLY U5 AirTanker to (24,25)
+  12  MOVE U1 WaterCrew to (5,14)
+  12  MOVE U2 FirebreakCrew to (19,0)
+  12  MOVE U3 Volunteer to (2,21)
+  12  FLY U4 Helicopter to (12,14)
+  12  FLY U5 AirTanker to (-1,-1)
+  13  MOVE U1 WaterCrew to (5,13)
+  13  MOVE U2 FirebreakCrew to (18,0)
+  13  MOVE U3 Volunteer to (2,20)
+  13  FLY U4 Helicopter to (17,19)
+  13  REFILL U5 AirTanker +8 water in 3 min, reserve 22
+  14  MOVE U1 WaterCrew to (6,13)
+  14  MOVE U2 FirebreakCrew to (17,0)
+  14  MOVE U3 Volunteer to (2,19)
+  14  FLY U4 Helicopter to (22,24)
+  14  REFILLING U5 AirTanker busy, 2 min left
+  15  MOVE U1 WaterCrew to (6,12)
+  15  MOVE U2 FirebreakCrew to (16,0)
+  15  MOVE U3 Volunteer to (3,19)
+  15  FLY U4 Helicopter to (28,28)
+  15  REFILLING U5 AirTanker busy, 1 min left
+  16  MOVE U1 WaterCrew to (5,12)
+  16  MOVE U2 FirebreakCrew to (15,0)
+  16  MOVE U3 Volunteer to (3,18)
+  16  FLY U4 Helicopter to (-1,-1)
+  16  FLY U5 AirTanker to (23,22)
+  17  MOVE U1 WaterCrew to (4,12)
+  17  MOVE U2 FirebreakCrew to (14,0)
+  17  MOVE U3 Volunteer to (3,17)
+  17  REFILL U4 Helicopter +4 water in 2 min, reserve 18
+  17  FLY U5 AirTanker to (16,14)
+  18  MOVE U1 WaterCrew to (4,11)
+  18  MOVE U2 FirebreakCrew to (13,0)
+  18  MOVE U3 Volunteer to (3,16)
+  18  REFILLING U4 Helicopter busy, 1 min left
+  18  FLY U5 AirTanker to (9,6)
+  19  MOVE U1 WaterCrew to (4,10)
+  19  MOVE U2 FirebreakCrew to (13,1)
+  19  MOVE U3 Volunteer to (3,15)
+  19  FLY U4 Helicopter to (25,25)
+  19  DROP U5 AirTanker on (5,0) cells 1, credits 19
+  20  MOVE U1 WaterCrew to (5,10)
+  20  MOVE U2 FirebreakCrew to (13,2)
+  20  MOVE U3 Volunteer to (3,14)
+  20  FLY U4 Helicopter to (20,20)
+  20  DROP U5 AirTanker on (6,6) cells 2, credits 14
+  21  MOVE U1 WaterCrew to (5,9)
+  21  MOVE U2 FirebreakCrew to (12,2)
+  21  MOVE U3 Volunteer to (4,14)
+  21  FLY U4 Helicopter to (15,15)
+  21  FLY U5 AirTanker to (14,13)
+  22  MOVE U1 WaterCrew to (5,8)
+  22  MOVE U2 FirebreakCrew to (11,2)
+  22  MOVE U3 Volunteer to (5,14)
+  22  FLY U4 Helicopter to (10,10)
+  22  FLY U5 AirTanker to (21,21)
+  23  MOVE U1 WaterCrew to (5,7)
+  23  MOVE U2 FirebreakCrew to (11,3)
+  23  MOVE U3 Volunteer to (5,13)
+  23  DROP U4 Helicopter on (5,6) cells 1, credits 11
+  23  FLY U5 AirTanker to (29,28)
+  24  MOVE U1 WaterCrew to (4,7)
+  24  MOVE U2 FirebreakCrew to (11,2)
+  24  MOVE U3 Volunteer to (4,13)
+  24  DROP U4 Helicopter on (4,5) cells 1, credits 8
+  24  FLY U5 AirTanker to (-1,-1)
+  25  MOVE U1 WaterCrew to (5,7)
+  25  MOVE U2 FirebreakCrew to (11,3)
+  25  MOVE U3 Volunteer to (5,13)
+  25  FLY U4 Helicopter to (9,10)
+  25  REFILL U5 AirTanker +8 water in 3 min, reserve 10
+  26  MOVE U1 WaterCrew to (6,7)
+  26  MOVE U2 FirebreakCrew to (12,3)
+  26  MOVE U3 Volunteer to (6,13)
+  26  FLY U4 Helicopter to (14,15)
+  26  REFILLING U5 AirTanker busy, 2 min left
+  27  MOVE U1 WaterCrew to (7,7)
+  27  MOVE U2 FirebreakCrew to (12,4)
+  27  MOVE U3 Volunteer to (7,13)
+  27  FLY U4 Helicopter to (19,20)
+  27  REFILLING U5 AirTanker busy, 1 min left
+  28  MOVE U1 WaterCrew to (8,7)
+  28  MOVE U2 FirebreakCrew to (13,4)
+  28  MOVE U3 Volunteer to (7,12)
+  28  FLY U4 Helicopter to (24,25)
+  28  FLY U5 AirTanker to (23,22)
+  29  WATER U1 WaterCrew on (8,6) cells 1, credits 7
+  29  MOVE U2 FirebreakCrew to (12,4)
+  29  MOVE U3 Volunteer to (7,11)
+  29  FLY U4 Helicopter to (29,29)
+  29  FLY U5 AirTanker to (16,14)
+  30  MOVE U1 WaterCrew to (9,7)
+  30  MOVE U2 FirebreakCrew to (13,4)
+  30  MOVE U3 Volunteer to (7,10)
+  30  FLY U4 Helicopter to (-1,-1)
+  30  DROP U5 AirTanker on (11,6) cells 2, credits 2
+  31  MOVE U1 WaterCrew to (10,7)
+  31  NO_ROUTE U2 FirebreakCrew
+  31  MOVE U3 Volunteer to (8,10)
+  31  REFILL U4 Helicopter +4 water in 2 min, reserve 6
+  31  BUDGET U5 AirTanker needs 5 credits, 2 left
+  32  MOVE U1 WaterCrew to (9,7)
+  32  NO_ROUTE U2 FirebreakCrew
+  32  MOVE U3 Volunteer to (9,10)
+  32  REFILLING U4 Helicopter busy, 1 min left
+  32  BUDGET U5 AirTanker needs 5 credits, 2 left
+  33  MOVE U1 WaterCrew to (10,7)
+  33  NO_ROUTE U2 FirebreakCrew
+  33  MOVE U3 Volunteer to (9,9)
+  33  FLY U4 Helicopter to (26,24)
+  33  BUDGET U5 AirTanker needs 5 credits, 2 left
+stop OUT after 33 minutes
+========================================================================
+A = 741, B = 63, reduction 91.5%
